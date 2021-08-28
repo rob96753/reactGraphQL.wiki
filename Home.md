@@ -21,4 +21,5 @@ The db.js file can be used to pass authorization values to the application so yo
 
 }
 
-export default github;</syntaxhighlight>
+export default github;
+</syntaxhighlight>
