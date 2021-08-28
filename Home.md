@@ -2,7 +2,7 @@ Welcome to the reactGraphQL wiki!
 
 
 The db.js file can be used to pass authorization values to the application so you can access the GitHub API.
-
+<code>
 <syntaxhighlight lang="javascript">
 
     const github = {
@@ -16,10 +16,11 @@ The db.js file can be used to pass authorization values to the application so yo
        "Content-Type": "application/json",
 
        Authorization: "<authorization key>"
+      }
+
     }
 
-}
-
-export default github;
+    export default github;
 
 </syntaxhighlight>
+</code>
